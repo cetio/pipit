@@ -30,9 +30,8 @@ Built for rapid iteration, extensibility, and it doesn't use Lua anywhere.
 
 ## 🚧 Roadmap
 
-Currently, the biggest hurdle with the project is the Myzomela allocator and implementing sequences which will be null characters in the buffer used to reference certain actions, such as text insertion, deletion, and things like tabs which act as special multi-character sequences.
+Currently, the biggest hurdle is implementing sequences which will be null characters in the buffer used to reference certain actions, such as text insertion, deletion, and things like tabs which act as special multi-character sequences.
 
-- [ ] Myzomela arbitrage and full implementation
 - [ ] D or C# based extensible plugin integration and sandboxing
 - [ ] Syntax trees
 - [ ] Proper build system using Make
